@@ -1,0 +1,15 @@
+C:\Users\Doki Raf\Downloads\Copada_IT202WM_LABACT1_FINAL\Copada_IT202WM_LABACT1_FINAL\bin\Debug\net6.0-windows\SmartParkingSystem.exe
+C:\Users\Doki Raf\Downloads\Copada_IT202WM_LABACT1_FINAL\Copada_IT202WM_LABACT1_FINAL\bin\Debug\net6.0-windows\SmartParkingSystem.deps.json
+C:\Users\Doki Raf\Downloads\Copada_IT202WM_LABACT1_FINAL\Copada_IT202WM_LABACT1_FINAL\bin\Debug\net6.0-windows\SmartParkingSystem.runtimeconfig.json
+C:\Users\Doki Raf\Downloads\Copada_IT202WM_LABACT1_FINAL\Copada_IT202WM_LABACT1_FINAL\bin\Debug\net6.0-windows\SmartParkingSystem.dll
+C:\Users\Doki Raf\Downloads\Copada_IT202WM_LABACT1_FINAL\Copada_IT202WM_LABACT1_FINAL\bin\Debug\net6.0-windows\SmartParkingSystem.pdb
+C:\Users\Doki Raf\Downloads\Copada_IT202WM_LABACT1_FINAL\Copada_IT202WM_LABACT1_FINAL\obj\Debug\net6.0-windows\SmartParkingSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Doki Raf\Downloads\Copada_IT202WM_LABACT1_FINAL\Copada_IT202WM_LABACT1_FINAL\obj\Debug\net6.0-windows\SmartParkingSystem.AssemblyInfoInputs.cache
+C:\Users\Doki Raf\Downloads\Copada_IT202WM_LABACT1_FINAL\Copada_IT202WM_LABACT1_FINAL\obj\Debug\net6.0-windows\SmartParkingSystem.AssemblyInfo.cs
+C:\Users\Doki Raf\Downloads\Copada_IT202WM_LABACT1_FINAL\Copada_IT202WM_LABACT1_FINAL\obj\Debug\net6.0-windows\SmartParkingSystem.csproj.CoreCompileInputs.cache
+C:\Users\Doki Raf\Downloads\Copada_IT202WM_LABACT1_FINAL\Copada_IT202WM_LABACT1_FINAL\obj\Debug\net6.0-windows\SmartParkingSystem.sourcelink.json
+C:\Users\Doki Raf\Downloads\Copada_IT202WM_LABACT1_FINAL\Copada_IT202WM_LABACT1_FINAL\obj\Debug\net6.0-windows\SmartParkingSystem.dll
+C:\Users\Doki Raf\Downloads\Copada_IT202WM_LABACT1_FINAL\Copada_IT202WM_LABACT1_FINAL\obj\Debug\net6.0-windows\refint\SmartParkingSystem.dll
+C:\Users\Doki Raf\Downloads\Copada_IT202WM_LABACT1_FINAL\Copada_IT202WM_LABACT1_FINAL\obj\Debug\net6.0-windows\SmartParkingSystem.pdb
+C:\Users\Doki Raf\Downloads\Copada_IT202WM_LABACT1_FINAL\Copada_IT202WM_LABACT1_FINAL\obj\Debug\net6.0-windows\SmartParkingSystem.genruntimeconfig.cache
+C:\Users\Doki Raf\Downloads\Copada_IT202WM_LABACT1_FINAL\Copada_IT202WM_LABACT1_FINAL\obj\Debug\net6.0-windows\ref\SmartParkingSystem.dll

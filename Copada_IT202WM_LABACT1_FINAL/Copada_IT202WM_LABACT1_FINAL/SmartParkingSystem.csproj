@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <!-- Change TargetFramework to match your Visual Studio:
+         net6.0-windows  = .NET 6
+         net8.0-windows  = .NET 8
+         net48           = .NET Framework 4.8
+         net47           = .NET Framework 4.7  -->
+    <TargetFramework>net6.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <AssemblyName>SmartParkingSystem</AssemblyName>
+    <RootNamespace>SmartParkingSystem</RootNamespace>
+  </PropertyGroup>
+
+</Project>
